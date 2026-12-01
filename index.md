@@ -1,7 +1,7 @@
 ---
 ---
 
-# The Cambridge-Oxford BioMind Lab
+# The BioMind Lab
 
 BioMind Lab | Dr Mary-Ellen Lynall, PI
 
