@@ -2,7 +2,7 @@
 name: Mary-Ellen Lynall
 image: images/lynall.jpg
 role: principal-investigator
-affiliation: University of Cambridge, University of Oxford
+affiliation: Wellcome Sanger Institute, University of Cambridge
 aliases:
   - M.E. Lynall
   - ME Lynall
