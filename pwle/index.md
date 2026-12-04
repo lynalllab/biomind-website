@@ -34,7 +34,7 @@ nav:
 
 <img class="opp-logo" src="/images/opp_logo.png" alt="Open Psychiatry Project logo">
 
-<p style="font-size: 1.08rem; line-height: 1.7; margin-bottom: 1.5rem;">Mental health biomarker data is currently fragmented across many resources and secure environments, making it difficult to assess how genes and molecules affect mental health. The Open Psychiatry Project changes that.</p>
+<p style="font-size: 1.08rem; line-height: 1.7; margin-bottom: 1.5rem;">Mental health biomarker data is currently fragmented across many resources and secure environments, making it difficult to assess how genes and molecules affect mental health. The Open Brain and Mind project changes that.</p>
 
 <h2 style="margin-bottom: 2rem;">Help us to shape this project</h2>
 
