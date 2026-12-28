@@ -3,7 +3,7 @@ name: Birgitta Olofsson
 image: images/Birgitta.jpg
 description: Programme Manager
 role: Programme Manager
-affiliation: University of Cambridge, and Newnham College
+affiliation: University of Cambridge
 links:
   LinkedIn: https://www.linkedin.com/in/dr-birgitta-olofsson/ 
 ---
