@@ -1,6 +1,6 @@
 ---
 name: Jessy Zhang
-image: images/
+image: images/Jessy Zhang.jpeg
 affiliation: University of Cambridge
 description: Resident doctor and PhD student
 role: phd
