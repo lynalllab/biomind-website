@@ -91,7 +91,7 @@ Mapping the brain-body interface with statistical genomics and biofluid assays â
 {%
   include button.html
   link="pwle"
-  text="Lived experience? Express interest in contributing to the Open Psychiatry Project"
+  text="Lived experience? Express interest in contributing to the Open Brain and Mind project"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
