@@ -63,6 +63,18 @@
   member: maryellenlynall
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.31234/osf.io/vkq2c_v4
+  title: 'Immune dysfunction in psychiatric disorders: emerging genomic insights'
+  authors:
+  - Isabelle McGrath
+  - Mary-Ellen Lynall
+  publisher: Society for the Improvement of Psychological Science
+  date: '2026-01-17'
+  link: https://doi.org/hbmkz4
+  orcid: 0000-0002-1939-7525
+  member: maryellenlynall
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1001/JAMAPSYCHIATRY.2025.4372
   title: Genetic and Phenotypic Associations With Sustained Antidepressant Use in
     Major Depressive Disorder
@@ -104,6 +116,18 @@
   publisher: Biological Psychiatry
   date: '2026-06-01'
   link: https://doi.org/hbgkqt
+  orcid: 0000-0002-1939-7525
+  member: maryellenlynall
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.31234/osf.io/vkq2c_v1
+  title: 'Immune dysfunction in psychiatric disorders: emerging genomic insights'
+  authors:
+  - Isabelle McGrath
+  - Mary-Ellen Lynall
+  publisher: Society for the Improvement of Psychological Science
+  date: '2025-10-16'
+  link: https://doi.org/hbb672
   orcid: 0000-0002-1939-7525
   member: maryellenlynall
   plugin: orcid.py
