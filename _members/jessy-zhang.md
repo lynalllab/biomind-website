@@ -2,7 +2,7 @@
 name: Jessy Zhang
 image: images/
 affiliation: University of Cambridge
-description: PhD student
+description: Resident doctor and PhD student
 role: phd
 links:
   orcid:
